@@ -1,6 +1,6 @@
 # CloudSaver AI - A Kiro Project
 
-**Built for Kiroween Hackathon 2026** | Category: *Skeleton Crew*
+**Built for Kiroween Hackathon 2026** | Category: *Costume Contest*
 
 CloudSaver AI is a web application built with Python, Streamlit, Pandas, and Plotly. It is an intelligent cloud optimization tool designed to help users monitor, analyze, and reduce cloud infrastructure costs.
 
