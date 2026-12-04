@@ -1,0 +1,16 @@
+@"
+# Python virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets & local environment files
+.env
+*.env
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
